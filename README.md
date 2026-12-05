@@ -1,6 +1,6 @@
 # Inferring Workflow QoS Requirements from DAG Structure
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-username>/<your-repo>/blob/main/DAG_QoS_Inference.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shreyas-reddy896/Final_DAG_QoS/blob/main/Final_DAG_QoS_Project.ipynb)
 
 Final project for **CS-595-01 Scalable Computing for AI**, Illinois Institute of Technology (Fall 2026).
 **Author:** Shreyas Harish Babu Reddy  |  **Research Lead:** Keith Bateman
